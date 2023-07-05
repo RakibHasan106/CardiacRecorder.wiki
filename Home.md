@@ -10,7 +10,7 @@
 - [Project Backlog]()
 - [Work Distribution](https://github.com/RakibHasan106/CardiacRecorder/wiki/Work-Distribution)
 - [Story Board Sequences]()
-- [User Interface Mockup]()
+- [User Interface Mockup](https://github.com/RakibHasan106/CardiacRecorder/wiki/UI-Mockup)
 - [UML Class Diagram]()
 - [Javadoc]()
 - [App Demonstration Video]()
