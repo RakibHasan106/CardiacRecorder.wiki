@@ -1,0 +1,13 @@
+# Mohammad Abtahe Alam (1907103)
+- Design Splash Screen
+- Design Login page
+- Design View Record
+- Design Edit Record
+
+# Md. Rakibul Hasan Adnan (1907106)
+- Design Homepage
+- Design Add Record Page
+- Design Profile View Page
+- UI Test
+- Create Readme file
+- Create Wiki
