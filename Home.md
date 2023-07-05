@@ -8,7 +8,7 @@
 
 - [Project Problem Description](https://github.com/RakibHasan106/CardiacRecorder/wiki/Project-Problem-description)
 - [Project Backlog]()
-- [Work Distribution]()
+- [Work Distribution](https://github.com/RakibHasan106/CardiacRecorder/wiki/Work-Distribution)
 - [Story Board Sequences]()
 - [User Interface Mockup]()
 - [UML Class Diagram]()
