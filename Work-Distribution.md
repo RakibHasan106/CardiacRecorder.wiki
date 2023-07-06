@@ -8,6 +8,7 @@
 - Firebase Authentication and realtime database
 - Unit Test 
 - UML Design
+- Worked on wiki 
 
 # Md. Rakibul Hasan Adnan (1907106)
 - Designed Homepage
