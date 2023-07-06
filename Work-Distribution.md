@@ -3,6 +3,7 @@
 - Design Login page
 - Design View Record
 - Design Edit Record
+- Unit Test 
 
 # Md. Rakibul Hasan Adnan (1907106)
 - Design Homepage
