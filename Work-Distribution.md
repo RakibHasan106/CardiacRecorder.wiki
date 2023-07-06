@@ -15,6 +15,9 @@
 - Designed Add Record Page
 - Designed Profile View Page
 - UI Test
-- Javadoc
 - Created Readme file
 - Created Wiki
+- Created Project Backlog
+- Created JavaDoc
+- Created Story Board Sequence
+- Created UI Mockup
