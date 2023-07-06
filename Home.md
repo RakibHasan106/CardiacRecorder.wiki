@@ -1,8 +1,26 @@
 # Welcome to the CardiacRecorder Wiki!
 
 # Team Members
-- [1907103 Mohammad Abtahe Alam](https://github.com/Abtahe103)
-- [1907106 Md. Rakibul Hasan Adnan](https://github.com/RakibHasan106)
+<table>
+<tr>
+
+<td><img src="https://github.com/RakibHasan106/CardiacRecorder/assets/68016728/40247978-8a68-4a3d-8a56-0dc3f9577821" height="500px" ></td>
+<td><img src="https://github.com/RakibHasan106/CardiacRecorder/assets/68016728/0fd58fb3-395d-4a7e-81f3-342bb67f110b" height="500px"></td>
+</tr>
+
+<tr>
+ <td> Name: Mohammad Abtahe Alam</td>
+<td> Name: Md.Rakibul Hasan Adnan</td>
+</tr>
+<tr><td> Roll: 1907103 </td>
+<td> Roll: 1907106 </td>
+</tr>
+<tr>
+<td> Github Profile : <a href="https://github.com/Abtahe103">Abtahe103</a> </td>
+<td> Github Profile : <a href="https://github.com/RakibHasan106">Adnan106</a></td>
+</tr>
+</table>
+
 
 # Important Links
 
