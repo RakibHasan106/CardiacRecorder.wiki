@@ -5,13 +5,15 @@
 - Designed View Record
 - Designed Edit Record
 - Worked on deleting and editing records
-- Javadoc
+- Firebase Authentication and realtimedatabase
 - Unit Test 
+- UML Design
 
 # Md. Rakibul Hasan Adnan (1907106)
 - Designed Homepage
 - Designed Add Record Page
 - Designed Profile View Page
 - UI Test
+- Javadoc
 - Created Readme file
 - Created Wiki
