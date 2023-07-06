@@ -1,6 +1,7 @@
 # Mohammad Abtahe Alam (1907103)
 - Design Splash Screen
 - Design Login page
+- Design Signup Page
 - Design View Record
 - Design Edit Record
 - Unit Test 
