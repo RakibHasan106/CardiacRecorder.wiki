@@ -11,7 +11,7 @@
 - [Work Distribution](https://github.com/RakibHasan106/CardiacRecorder/wiki/Work-Distribution)
 - [Story Board Sequences]()
 - [User Interface Mockup](https://github.com/RakibHasan106/CardiacRecorder/wiki/UI-Mockup)
-- [UML Class Diagram]()
+- [UML Class Diagram](https://github.com/RakibHasan106/CardiacRecorder/wiki/UML-Class-Diagram)
 - [Javadoc]()
 - [App Demonstration Video]()
 - [App Unit, UI testing Video]()
