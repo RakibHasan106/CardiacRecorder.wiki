@@ -1,4 +1,6 @@
 # Splash Screen
+<img src="https://github.com/RakibHasan106/CardiacRecorder/assets/68016728/fd9d289e-28c6-437a-8fe7-5e254589d5cc" height="400px" width="200px">
+
 # Log In
 <img src="https://github.com/RakibHasan106/CardiacRecorder/assets/68016728/3d921b3b-3506-4240-a3ba-d4d2c6349ef3" height="400px" width="200px">
 
