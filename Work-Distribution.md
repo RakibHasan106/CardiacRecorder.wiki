@@ -5,7 +5,7 @@
 - Designed View Record
 - Designed Edit Record
 - Worked on deleting and updating records
-- Firebase Authentication and realtimedatabase
+- Firebase Authentication and realtime database
 - Unit Test 
 - UML Design
 
