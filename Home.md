@@ -7,7 +7,7 @@
 # Important Links
 
 - [Project Problem Description](https://github.com/RakibHasan106/CardiacRecorder/wiki/Project-Problem-description)
-- [Project Backlog]()
+- [Project Backlog](https://github.com/users/RakibHasan106/projects/1)
 - [Work Distribution](https://github.com/RakibHasan106/CardiacRecorder/wiki/Work-Distribution)
 - [Story Board Sequences]()
 - [User Interface Mockup](https://github.com/RakibHasan106/CardiacRecorder/wiki/UI-Mockup)
