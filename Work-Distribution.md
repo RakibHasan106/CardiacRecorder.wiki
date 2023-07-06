@@ -4,7 +4,7 @@
 - Designed Signup Page
 - Designed View Record
 - Designed Edit Record
-- Worked on deleting and editing records
+- Worked on deleting and updating records
 - Firebase Authentication and realtimedatabase
 - Unit Test 
 - UML Design
