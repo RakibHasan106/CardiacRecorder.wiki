@@ -13,5 +13,5 @@
 - [User Interface Mockup](https://github.com/RakibHasan106/CardiacRecorder/wiki/UI-Mockup)
 - [UML Class Diagram](https://github.com/RakibHasan106/CardiacRecorder/wiki/UML-Class-Diagram)
 - [Javadoc]()
-- [App Demonstration Video](https://github.com/RakibHasan106/CardiacRecorder/wiki/App-Demonstration-Video)
+- [App Demonstration Video](https://www.youtube.com/watch?v=d_9df6J8blE&ab_channel=AbtaheAlam)
 - [App Unit, UI testing Video]()
