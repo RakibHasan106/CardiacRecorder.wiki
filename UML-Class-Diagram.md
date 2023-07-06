@@ -1,3 +1,3 @@
 #UML Class Diagram
 
-<img src="https://github.com/RakibHasan106/CardiacRecorder/assets/74531694/f9bc20df-baa5-409f-aae2-a18f64b51057" height=600px width=1500px>
+![Slide1](https://github.com/RakibHasan106/CardiacRecorder/assets/74531694/cc083e69-63b1-49c3-8b82-d55c930ab58c)
